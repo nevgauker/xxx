@@ -24,7 +24,7 @@
     "husky": "^9",
     "lint-staged": "^15",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^6"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
