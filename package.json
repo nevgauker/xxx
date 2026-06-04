@@ -22,7 +22,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.7",
     "husky": "^9",
-    "lint-staged": "^15",
+    "lint-staged": "^17",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
